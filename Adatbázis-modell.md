@@ -1,2 +1,2 @@
 ![](https://github.com/klucsik/hovadobjam/blob/master/images/hovadobjam%20datamodell.png)
-[diagramm szerkesztése](https://www.draw.io/?title=hovadobjam%20adatmodell.png&url=https%3A%2F%2Fgithub.com%2klucsik%2hovadobjam%2blob%2master%2images%2hovadobjam%20datamodell.xml)
+[diagramm szerkesztése](https://www.draw.io/?state=%7B%22ids%22:%5B%221EAW84ZaXOJmQ6n4YkGxfyeHfyfc7qpCm%22%5D,%22action%22:%22open%22,%22userId%22:%22109611737438263006852%22%7D#Hklucsik%2Fhovadobjam%2Fmaster%2Fimages%2Fhovadobjam%20datamodell.xml)
