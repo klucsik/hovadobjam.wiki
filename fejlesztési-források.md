@@ -11,6 +11,7 @@ https://techtutorialsx.com/2017/01/07/flask-parsing-json-data/
 https://docs.sqlalchemy.org/en/13/orm/tutorial.html#adding-and-updating-objects
 https://docs.sqlalchemy.org/en/13/orm/mapped_attributes.html#simple-validators
 https://towardsdatascience.com/sqlalchemy-python-tutorial-79a577141a91
+http://www.leeladharan.com/sqlalchemy-query-with-or-and-like-common-filters
 
 ### Python:
 https://realpython.com/python-logging/
